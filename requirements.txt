@@ -10,7 +10,7 @@ Shiboken6>=6.6.0
 ## 图像/视频处理
 opencv-python>=4.8.1
 numpy>=1.26.0
-pillow>=10.1.0
+pillow>=12.2.0
 # ffmpeg-python==0.2.0  # 废弃：已无人维护，代码使用 subprocess 直接调用 ffmpeg CLI
 
 ## 音频分析
@@ -43,7 +43,7 @@ pyyaml>=6.0.1
 psutil>=5.9.6
 
 ## 安全/加密
-cryptography>=41.0.0
+cryptography>=46.0.7
 keyring>=24.0.0
 
 ## 视频编辑（可选）
@@ -66,7 +66,7 @@ packaging>=21.0
 # =======================
 
 ## 测试框架
-pytest>=7.4.0
+pytest>=9.0.3
 pytest-cov>=4.1.0
 pytest-asyncio>=0.21.0
 pytest-timeout>=2.1.0
